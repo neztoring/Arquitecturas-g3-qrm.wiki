@@ -1,10 +1,10 @@
 ## **CCP**
 
 La compañía comercializadora de productos CCP es una empresa dedicada a la distribución y venta de productos de consumo masivo con operación en 5 países y más de 400 ciudades en total La actividad económica de CCP se centra en las siguientes grandes actividades:
-• Selección y compra de productos, a fabricantes e importadores, en grandes volúmenes. 
-• Almacenamiento en bodegas de los productos adquiridos.
-• Venta de productos a grandes superficies, supermercados, autoservicios, mercados, minimercados y pequeñas tiendas.
-• Distribución y entrega de los productos vendidos a los clientes en el menor tiempo posible.
+* Selección y compra de productos, a fabricantes e importadores, en grandes volúmenes. 
+* Almacenamiento en bodegas de los productos adquiridos.
+* Venta de productos a grandes superficies, supermercados, autoservicios, mercados, minimercados y pequeñas tiendas.
+* Distribución y entrega de los productos vendidos a los clientes en el menor tiempo posible.
 
 
 ### Selección y compra de productos
